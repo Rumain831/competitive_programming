@@ -69,7 +69,7 @@ struct Rerooting{
     int m=to[now].size(); 
     if(par!=-1) m--;
     ansData y=up;
-    merge(y, left[now][m])
+    merge(y, left[now][m]);
     vertex(y, now);
     ans[now]=y;    
     int id=1;
