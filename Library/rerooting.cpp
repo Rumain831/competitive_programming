@@ -36,7 +36,7 @@ struct Rerooting{
     to[u].emplace_back(u, v, x);
   }
 
-  void vertex(ansData& tar, int id){
+  void vertex(ansData& tar, int id){//葉のときの処理はここに
     tar.cnt+=1;
   };
   void edge(ansData& tar, int from, int to, einfo w){
